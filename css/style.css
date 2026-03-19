@@ -1,0 +1,30 @@
+.material-icons{
+    color:                              blue                            ;
+    margin-right:                       5px                               ;
+}
+.page-content{
+    background-color:                   whitesmoke                      ;
+}
+.mmm{
+    padding: 0 10px;
+}
+.titulo{
+    padding:                            20px                            ;
+    color:                              blue                          ;
+    font-size:                          32px                            ;
+}
+.fondo{
+    color:                              #111                        ;
+    background-color:                   #ddd                         ;
+    padding: 0;
+    margin: 0;
+}
+.imgicon{
+    width:                              35px;
+    height:                             35px;
+    border-radius:                      50%;
+}
+
+.card--1{
+    text-align:                         center;
+}
